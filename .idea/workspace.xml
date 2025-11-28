@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="57560851-e65e-4e61-88ab-e9a7e61c9fa1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/annotations/LogExecutionTime.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/annotations/logging/PerformanceLogger.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/notification/ExternalNotificationService.java" afterDir="false" />
