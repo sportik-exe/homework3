@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="57560851-e65e-4e61-88ab-e9a7e61c9fa1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/annotations/LogExecutionTime.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/annotations/logging/PerformanceLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/notification/ExternalNotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/notification/NotificationAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/notification/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/PaymentGatewayService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/SecurityLoggingProxy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/strategy/BankTransferStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/strategy/CardPaymentStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/strategy/DigitalWalletStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/strategy/PaymentStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/gigabank/accountmanagement/test/TestNewFunctional.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/BankAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/BankAccount.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/Transaction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/Transaction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/AnalyticsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/AnalyticsService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/BankAccountService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/gigabank/accountmanagement/service/BankAccountService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/java/TestAnalyticsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/test/java/TestAnalyticsService.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="AnnotationType" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="360joMBdisaiGymJz48yywbKQwt" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.TestNewFunctional.executor": "Run",
+    "JUnit.TestNewFunctional.testCardPaymentStrategyReducesBalance.executor": "Run",
+    "JUnit.TestNewFunctional.testLogExecutionTimeAnnotation.executor": "Run",
+    "JUnit.TestNewFunctional.testTransactionBuilderAllFields.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "homework2-sportik-exe",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.TestNewFunctional">
+    <configuration name="TestNewFunctional" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="AccountManagementService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="gigabank.accountmanagement.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="gigabank.accountmanagement.test" />
+      <option name="MAIN_CLASS_NAME" value="gigabank.accountmanagement.test.TestNewFunctional" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNewFunctional.testCardPaymentStrategyReducesBalance" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="AccountManagementService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="gigabank.accountmanagement.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="gigabank.accountmanagement.test" />
+      <option name="MAIN_CLASS_NAME" value="gigabank.accountmanagement.test.TestNewFunctional" />
+      <option name="METHOD_NAME" value="testCardPaymentStrategyReducesBalance" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNewFunctional.testLogExecutionTimeAnnotation" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="AccountManagementService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="gigabank.accountmanagement.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="gigabank.accountmanagement.test" />
+      <option name="MAIN_CLASS_NAME" value="gigabank.accountmanagement.test.TestNewFunctional" />
+      <option name="METHOD_NAME" value="testLogExecutionTimeAnnotation" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNewFunctional.testTransactionBuilderAllFields" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="AccountManagementService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="gigabank.accountmanagement.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="gigabank.accountmanagement.test" />
+      <option name="MAIN_CLASS_NAME" value="gigabank.accountmanagement.test.TestNewFunctional" />
+      <option name="METHOD_NAME" value="testTransactionBuilderAllFields" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="gigabanksystem3" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="gigabanksystem3" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.TestNewFunctional" />
+        <item itemvalue="JUnit.TestNewFunctional.testLogExecutionTimeAnnotation" />
+        <item itemvalue="JUnit.TestNewFunctional.testCardPaymentStrategyReducesBalance" />
+        <item itemvalue="JUnit.TestNewFunctional.testTransactionBuilderAllFields" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="57560851-e65e-4e61-88ab-e9a7e61c9fa1" name="Changes" comment="" />
+      <created>1764150556365</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764150556365</updated>
+    </task>
+    <servers />
+  </component>
+</project>

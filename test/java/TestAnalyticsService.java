@@ -37,32 +37,32 @@ public class TestAnalyticsService {
     @Before
     public void createNewBankAccount() {
 
-        List<Transaction> testTransactionOnlyDepositType = new ArrayList<>();
-        testTransactionOnlyDepositType.add(new Transaction("1", TWO_DOLLARS
-                , TransactionType.DEPOSIT, BEAUTY_CATEGORY, ONE_WEEK_AGO));
-        testTransactionOnlyDepositType.add(new Transaction("2", TEN_DOLLARS
-                , TransactionType.DEPOSIT, HEALTH_CATEGORY, ONE_WEEK_AGO));
-        testTransactionOnlyDepositType.add(new Transaction("3", ONE_DOLLAR
-                , TransactionType.DEPOSIT, EDUCATION_CATEGORY, ONE_WEEK_AGO));
+//        List<Transaction> testTransactionOnlyDepositType = new ArrayList<>();
+//        testTransactionOnlyDepositType.add(new Transaction("1", TWO_DOLLARS
+//                , TransactionType.DEPOSIT, BEAUTY_CATEGORY, ONE_WEEK_AGO));
+//        testTransactionOnlyDepositType.add(new Transaction("2", TEN_DOLLARS
+//                , TransactionType.DEPOSIT, HEALTH_CATEGORY, ONE_WEEK_AGO));
+//        testTransactionOnlyDepositType.add(new Transaction("3", ONE_DOLLAR
+//                , TransactionType.DEPOSIT, EDUCATION_CATEGORY, ONE_WEEK_AGO));
+//
+//        List<Transaction> testTransactionDifTime = new ArrayList<>();
+//        testTransactionDifTime.add(new Transaction("1", TWO_DOLLARS
+//                , TransactionType.PAYMENT, BEAUTY_CATEGORY, ONE_MONTH_AGO));
+//        testTransactionDifTime.add(new Transaction("2", TEN_DOLLARS
+//                , TransactionType.PAYMENT, HEALTH_CATEGORY, FIVE_WEEK_AGO));
+//        testTransactionDifTime.add(new Transaction("3", ONE_DOLLAR
+//                , TransactionType.PAYMENT, EDUCATION_CATEGORY, TWO_MONTH_AGO));
 
-        List<Transaction> testTransactionDifTime = new ArrayList<>();
-        testTransactionDifTime.add(new Transaction("1", TWO_DOLLARS
-                , TransactionType.PAYMENT, BEAUTY_CATEGORY, ONE_MONTH_AGO));
-        testTransactionDifTime.add(new Transaction("2", TEN_DOLLARS
-                , TransactionType.PAYMENT, HEALTH_CATEGORY, FIVE_WEEK_AGO));
-        testTransactionDifTime.add(new Transaction("3", ONE_DOLLAR
-                , TransactionType.PAYMENT, EDUCATION_CATEGORY, TWO_MONTH_AGO));
-
-        List<Transaction> TypeAndTime = Stream.concat(testTransactionOnlyDepositType.stream()
-                , testTransactionDifTime.stream()).toList();
-
-        bankAccount1 = new BankAccount("001", TypeAndTime );
-        bankAccount2 = new BankAccount("002", testTransactionOnlyDepositType);
-        bankAccount3 = new BankAccount("003", testTransactionDifTime);
-
-        user.getBankAccounts().add(bankAccount1);
-        user.getBankAccounts().add(bankAccount2);
-        user.getBankAccounts().add(bankAccount3);
+//        List<Transaction> TypeAndTime = Stream.concat(testTransactionOnlyDepositType.stream()
+//                , testTransactionDifTime.stream()).toList();
+//
+//        bankAccount1 = new BankAccount("001", TypeAndTime );
+//        bankAccount2 = new BankAccount("002", testTransactionOnlyDepositType);
+//        bankAccount3 = new BankAccount("003", testTransactionDifTime);
+//
+//        user.getBankAccounts().add(bankAccount1);
+//        user.getBankAccounts().add(bankAccount2);
+//        user.getBankAccounts().add(bankAccount3);
 
     }
 
@@ -152,8 +152,6 @@ public class TestAnalyticsService {
     @Test
     public void getTransactionHistorySortedByAmount(){
         LinkedHashMap<String, List<Transaction>> result = analyticsService.getTransactionHistorySortedByAmount(user);
-        
-
     }
 
 

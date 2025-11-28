@@ -16,4 +16,7 @@ public class User {
     private String lastName;
     private LocalDate birthDate;
     private List<BankAccount> bankAccounts;
+    private String phone;
+    private String email;
+
 }

@@ -3,6 +3,7 @@ package gigabank.accountmanagement.entity;
 import lombok.Data;
 
 import java.math.BigDecimal;
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -18,5 +19,8 @@ public class BankAccount {
     public BankAccount(String id, List<Transaction> transactions) {
         this.id = id;
         this.transactions = transactions;
+    }
+    public BankAccount() {
+        this.transactions = new ArrayList<>();
     }
 }

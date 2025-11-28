@@ -1,5 +1,6 @@
 package gigabank.accountmanagement.entity;
 
+import lombok.Builder;
 import lombok.Data;
 
 import java.math.BigDecimal;
@@ -9,6 +10,7 @@ import java.time.LocalDateTime;
  * Информация о совершенной банковской транзакции
  */
 @Data
+@Builder
 public class Transaction {
     private String id;
     private BigDecimal value;
@@ -16,12 +18,10 @@ public class Transaction {
     private String category;
     private BankAccount bankAccount;
     private LocalDateTime createdDate;
+    private String merchantName;
+    private String merchantCategoryCode;
+    private String cardNumber;
+    private String bankName;
+    private String digitalWalletId;
 
-    public Transaction(String id, BigDecimal value, TransactionType type, String category,  LocalDateTime createdDate) {
-        this.id = id;
-        this.value = value;
-        this.type = type;
-        this.category = category;
-        this.createdDate = createdDate;
-    }
 }
